@@ -7,29 +7,17 @@
     <link rel="icon" href="tri.png">
 </head>
 <body>
+    <canvas id="canvas" width="200" height="100"></canvas>
     <header>
         <h1>
         Ni hao my jolly friends</h1>
         <p>For advent day 10, I'm combining all the web projects, including smeantic html from d5, 
-            the xmas tree from d7 and audio visualizer from d8 + spotify api so you can send me songs
+            the xmas tree from d7 and audio visualizer from d8 so you can play your music while your send me gift :33
              instead of words :33</p>
     </header>
     <aside>
         <input type="file" id="file" accept="audio/*">
         <audio id="audio" controls></audio>
-        <div id="queue">
-            <p>Here are the songs queued</p>
-        </div>
-
-        <div id="visualizer">
-            <h3>
-                See your music
-            </h3>
-            <canvas id="canvas" width="200" height="100">
-
-            </canvas>
-
-        </div>
     </aside>
     <main>
         <div id="tree">

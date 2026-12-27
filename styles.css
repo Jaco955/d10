@@ -7,7 +7,7 @@
 
 body{
     font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
+    background-color: transparent;
     color: #333;
     line-height: 1.6;
 
@@ -17,26 +17,34 @@ body{
     column-gap: 10px;
     row-gap: 0;
     min-height: 100vh;
+    position: relative;
 }
 
+html {
+    background: #111;
+}
 
 header {
     grid-column: 1 / span 2;
     grid-row: 1;
-    background-color: #2a802c;
+    background-color: rgba(42, 128, 44, 0.92);
     color: white;
     padding: 20px;
     text-align: center;
     width: 100%;
+    position: relative;
+    z-index: 1;
 }
 aside {
-    background-color: #fff;
+    background-color: rgba(255, 255, 255, 0.9);
     grid-row: 2;
     padding: 20px;
     border-right: 1px solid #ccc;
     display: flex;
     flex-direction: column;
     grid-column: 1;
+    position: relative;
+    z-index: 1;
 }
 
 main {
@@ -44,11 +52,15 @@ main {
     grid-row: 2;
 
     margin: 20px;
+    background: rgba(244, 244, 244, 0.82);
+    border-radius: 12px;
     display: flex;
     flex-direction: column;
     text-align: center;
     align-items: center;
     justify-content: center;
+    position: relative;
+    z-index: 1;
 }
 
 #trii {
@@ -157,10 +169,13 @@ dialog::backdrop {
 
 
 #canvas {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
     display: block;
-    margin: 0 auto;
     background-color: #000;
-    border: 1px solid #333;
-    height: 100px;
-    width: 200px;
+    border: 0;
+    height: 100vh;
+    width: 100vw;
 }

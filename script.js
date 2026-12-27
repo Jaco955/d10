@@ -124,6 +124,14 @@ const audio = document.getElementById("audio"); // you play audio through this
 const canvas = document.getElementById("canvas"); // the tag we draw our visualizer to
 const ctx = canvas.getContext("2d"); // allows us to draw to the canvas
 
+function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+}
+
+resizeCanvas();
+window.addEventListener("resize", resizeCanvas);
+
 file.onchange = () => { // makes the function run whenever you upload a file
     if (!file.files.length) return; // only run if a file was selected
 
@@ -180,9 +188,6 @@ function getFrequencyRange(minFreq, maxFreq) { //returns avg value
 
 
 
-
-
-ctx.fillRect(0,0,50,100);
 function draw() {
     analyzer.getByteFrequencyData(data);
 
