@@ -1,0 +1,95 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The sound of christmas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="tri.png">
+</head>
+<body>
+    <header>
+        <h1>
+        Ni hao my jolly friends</h1>
+        <p>For advent day 10, I'm combining all the web projects, including smeantic html from d5, 
+            the xmas tree from d7 and audio visualizer from d8 + spotify api so you can send me songs
+             instead of words :33</p>
+    </header>
+    <aside>
+        <div id="queue">
+            <p>Here are the songs queued</p>
+        </div>
+
+        <div id="visualizer">
+            <h3>
+                See your music
+            </h3>
+
+        </div>
+    </aside>
+    <main>
+        <div id="tree">
+            <h3>Tap the tree to add gift</h3>
+
+            <div>
+                <div id="trii">
+                    
+                <img id="triPic" src="tri.png" alt="jolly xmas tri">
+                </div>
+
+            </div>
+        
+            
+        <p id="hint" hidden>tap the tree where you want your gift!</p>
+
+        <button id="hangButton">leave me a gift :33 </button>
+        <button id="cancelButton" class="outline" hidden>cancel :[</button>
+
+        <dialog id="writeBox">
+            <form id="form">
+                <h2>send me a christmas gift!</h2>
+                <p>Pick a gift:</p>
+        <div id="picker">
+            <div id="gifts">
+                <label><input type="radio" name="gift" value="gift1.png" checked><img src="gift1.png" alt="Gift 1"></label>
+            <label><input type="radio" name="gift" value=   "gift2.png"><img src="gift2.png" alt="Gift 2"></label>
+            <label><input type="radio" name="gift" value="gift3.png"><img src="gift3.png" alt="Gift 3"></label>
+            </div>
+        </div>
+        <div class="fields">
+            <label for="nameInput">your name</label>
+            <input id="nameInput" type="text" maxlength="30" required>
+
+            <label for="messageInput">your message</label>
+            <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
+        </div>
+ 
+        <p class="note">everyone who visits this page can read your message :]</p>
+ 
+        <button type="submit">hang gift on tree :D</button>
+        <button type="button" id="formCancel" class="outline">cancel</button>
+            </form>
+        </dialog>
+
+        <dialog id="readBox">
+            <img id="readGift" alt="" width="80">
+            <p id="readMessage"></p>
+            <p id="readName" class="note"></p>
+            <button id="closeButton" class="outline">close</button>
+        </dialog>
+        </div>
+        
+
+    </main>
+    
+    <footer>
+
+    </footer>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+
+        <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+        <script src="script.js"></script>
+
+    
+</body>
+</html>
